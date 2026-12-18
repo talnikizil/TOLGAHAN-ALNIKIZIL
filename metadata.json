@@ -1,0 +1,6 @@
+{
+  "name": "Posta Özeti",
+  "description": "Gelen e-postalarınızı inceleyip önemli olanları ve doğrudan sizden istenen işleri özetleyen, ilgisiz iletileri okundu işaretleyen akıllı posta asistanı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
